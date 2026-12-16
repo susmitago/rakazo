@@ -354,6 +354,8 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the development workflow and test m
 
 ## Documentation
 
+For account questions, see the [account guide](docs/account.md). Before upgrading a self-hosted instance, check the [changelog](CHANGELOG.md) for version-specific changes.
+
 Chinese guides cover [self-hosting](./docs/zh-CN/self-host.md), [models](./docs/zh-CN/self-host-models.md),
 [backups](./docs/zh-CN/self-host-backups.md), [upgrading](./docs/zh-CN/self-host-upgrading.md), and
 [restricted networks](./docs/zh-CN/self-host-restricted-network.md).
