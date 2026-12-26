@@ -115,7 +115,7 @@ There is no cache, broker or vector database to run.
 
 Listing bots on the web app:
 
-1. `apps/web/src/pages/space/Board.tsx` calls `useQuery(queries.bots.list.queryOptions())`.
+1. `apps/web/src/pages/space/Calendar.tsx` calls `useQuery(queries.bots.list.queryOptions())`.
 2. `apps/web/src/lib/query/rpc.ts` posts to `/rpc` with the session cookie and the current
    Space in a header.
 3. The web server (`apps/web/server/api-proxy.ts`) or the reverse proxy forwards `/rpc` to the API.
